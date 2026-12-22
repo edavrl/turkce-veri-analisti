@@ -1,0 +1,5 @@
+id,urun,mevcut_kategori,gelir,alternatif_kategori
+1,Dizüstü bilgisayar,Elektronik,190,
+2,Mutfak robotu,Ev Aletleri,165,
+3,Akıllı mutfak ekranı,Elektronik,20,Ev Aletleri
+4,Wi-Fi özellikli kahve makinesi,Elektronik,20,Ev Aletleri
